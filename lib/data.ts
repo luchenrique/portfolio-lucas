@@ -67,12 +67,6 @@ export const portfolioData = {
     ],
     education: [
       {
-        institution: "EAD",
-        degree: "Pós-graduação em IA para Devs",
-        period: "Atualmente",
-        location: ""
-      },
-      {
         institution: "Uni-FACEF",
         degree: "Bacharelado em Engenharia de Software",
         period: "2021 - 2024",
@@ -195,12 +189,6 @@ export const portfolioData = {
       }
     ],
     education: [
-      {
-        institution: "Distance Learning (EAD)",
-        degree: "Postgraduate in AI for Devs",
-        period: "Currently",
-        location: ""
-      },
       {
         institution: "Uni-FACEF",
         degree: "Bachelor's in Software Engineering",
